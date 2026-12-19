@@ -19,7 +19,6 @@
 - Liste des comptes en JSON (Gson) ou XML (Simple XML) via le choix en haut
 - Ajout (bouton +), modification (Edit), suppression (Delete)
 
-## Depannage
-- "CLEARTEXT communication not permitted" : verifier network_security_config + manifest
-- "Failed to connect to /10.0.2.2:8082" : backend non lance
-- Liste XML vide : verifier que le backend renvoie bien <List><item>...</item></List>
+## ScreenShots
+<img width="340" height="435" alt="Capture d&#39;écran 2026-12-19 161127" src="https://github.com/user-attachments/assets/8411f31a-5f7c-4024-a054-1935b04bbda6" />
+<img width="213" height="400" alt="Capture d&#39;écran 2026-12-19 161251" src="https://github.com/user-attachments/assets/a6ff19df-b5d1-4d98-8970-8590cb81fc0f" />
